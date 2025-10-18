@@ -22,10 +22,14 @@ fun downTo5(){
 }
 // array of
 fun arrayforloopiteration(){
-    println(".......array iteration in for loop.......")
     var x=arrayOf("I",2,"Muhammad Munir");
+    println(".......array iteration in for loop without index.......")
     for(i in x){
         println(i);
+    }
+    println(".......array iteration in for loop without index.......")
+    for((index,value) in x.withIndex()){
+        println("x is ${value} on index ${index} ");
     }
 }
 fun main(){
